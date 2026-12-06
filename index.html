@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SoraYume – Campus Essentials</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="pen" viewBox="0 0 48 48"><path d="M10 38l2-8 18-18 6 6-18 18zM28 14l6 6M10 38l8-2"/></symbol>
+<symbol id="book" viewBox="0 0 48 48"><path d="M8 9h13a5 5 0 0 1 5 5v25a4 4 0 0 0-4-4H8zM40 9H27M40 9v26H30a4 4 0 0 0-4 4"/></symbol>
+<symbol id="laptop" viewBox="0 0 48 48"><path d="M10 12h28v19H10zM5 37h38l-3 3H8z"/></symbol>
+<symbol id="bag" viewBox="0 0 48 48"><path d="M12 18h24l3 22H9zM18 18v-4a6 6 0 0 1 12 0v4"/></symbol>
+<symbol id="desk" viewBox="0 0 48 48"><path d="M14 41h16M22 41V27M22 27l9-15M27 8l10 8-6 6z"/></symbol>
+<symbol id="print" viewBox="0 0 48 48"><path d="M14 18V7h20v11M10 18h28v16h-6M16 28h16v13H16zM10 34h6"/></symbol>
+</svg>
+
+<header class="top"><div class="wrap bar">
+  <a class="logo" href="#beranda" aria-label="SoraYume – Beranda"><b id="logoMark"><svg class="i" style="stroke-width:2.6"><use href="#pen"/></svg></b><span>SoraYume</span></a>
+  <nav id="nav" aria-label="Menu utama">
+    <a href="#beranda">Beranda</a><a href="#produk">Produk</a><a href="#layanan">Layanan</a><a href="#tentang">Tentang Kami</a><a href="#kontak">Kontak</a><a href="#akun">Akun</a><a class="navcta" data-wa="Halo SoraYume, saya mau tanya & order." href="#">Tanya & Order</a>
+  </nav>
+  <div class="acts">
+    <button class="ibtn" id="theme" aria-label="Ganti mode gelap/terang">🌙</button>
+    <a class="ibtn" href="#keranjang" aria-label="Keranjang">🛒<span class="cc" id="cc">0</span></a>
+    <a class="btn" data-wa="Halo SoraYume, saya mau tanya & order." href="#">Tanya & Order</a>
+    <button class="ibtn burger" id="burger" aria-label="Buka menu" aria-expanded="false">☰</button>
+  </div>
+</div></header>
+
+<main>
+<!-- BERANDA -->
+<div class="page" id="p-beranda">
+ <div class="wrap hero">
+  <div>
+   <span class="eyebrow">Campus Essentials</span>
+   <h1>Semua Kebutuhan Kuliah, Beres di Sini</h1>
+   <p>Dari alat tulis, buku catatan, sampai perlengkapan meja belajar. Ada paket hemat dan diskon buat mahasiswa, gampang dipesan lewat WhatsApp.</p>
+   <div class="cta"><a class="btn" href="#produk">Lihat Katalog</a><a class="btn alt" data-wa="Halo SoraYume, saya mau tanya & order." href="#">Tanya & Order</a></div>
+   <form id="hForm" role="search" style="display:flex;gap:10px;margin-top:18px;max-width:460px"><input id="hInput" type="search" placeholder="Cari produk…" aria-label="Cari produk"><button class="btn alt" type="submit" style="flex-shrink:0">Cari</button></form>
+  </div>
+  <div class="art" id="heroArt">
+   <!-- Ganti dengan foto: isi CFG.heroImage di bagian script -->
+   <div class="blob" style="width:70%;aspect-ratio:1;right:-15%;top:-10%"></div>
+   <div class="ic" style="left:10%;top:12%;color:#c4691a"><svg class="i"><use href="#pen"/></svg></div>
+   <div class="ic" style="right:12%;top:22%;color:#3f6f8f"><svg class="i"><use href="#book"/></svg></div>
+   <div class="ic" style="left:30%;bottom:12%;color:#3f7a58"><svg class="i"><use href="#laptop"/></svg></div>
+  </div>
+ </div>
+
+ <section><div class="wrap">
+  <h2>Cari berdasarkan kategori</h2>
+  <div class="grid g5" id="cats"></div>
+ </div></section>
+
+ <section><div class="wrap">
+  <h2>Produk pilihan</h2><p>Produk unggulan pilihan kami.</p>
+  <div class="grid g4" id="featured"></div>
+  <p style="margin-top:20px"><a class="btn alt" href="#produk">Lihat semua produk →</a></p>
+ </div></section>
+
+ <section><div class="wrap"><div class="band grid g2" style="align-items:center">
+  <div><span class="eyebrow" style="background:var(--card)">Layanan & Paket Hemat</span>
+   <h2>Paket bundling & cetak jilid</h2>
+   <p>Mau mulai semester baru atau lagi garap tugas akhir? Pilih paket bundling hemat atau titip cetak & jilid dokumen. Detail paket dan diskon bisa kamu tanyakan langsung via WhatsApp.</p></div>
+  <div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn" href="#layanan">Lihat Layanan</a><a class="btn alt" data-wa="Halo, saya mau tanya paket bundling / cetak." href="#">Tanya Paket</a></div>
+ </div></div></section>
+
+ <section><div class="wrap">
+  <h2>Paket hemat mahasiswa</h2><p>Lebih hemat dengan paket bundling, belanja kebutuhan kuliah sekali jalan.</p>
+  <div class="grid g3" id="homeSvc"></div>
+ </div></section>
+
+ <section><div class="wrap">
+  <h2>Kenapa SoraYume?</h2>
+  <div class="grid g3">
+   <div class="card"><h3>Pilihan lengkap</h3><p>Alat tulis, buku, aksesori laptop, tas, sampai meja belajar dikumpulkan di satu tempat.</p></div>
+   <div class="card"><h3>Checkout gampang</h3><p>Masukkan ke keranjang, checkout, lalu pantau status pesananmu dari akun.</p></div>
+   <div class="card"><h3>Ada layanan cetak & jilid</h3><p>Sekalian urus tugas, makalah, atau skripsimu.</p></div>
+  </div>
+ </div></section>
+
+ <section><div class="wrap grid g2" style="align-items:start">
+  <div><h2>FAQ</h2>
+   <details><summary>Cara pesannya gimana?</summary><p>Masuk atau daftar akun, tambahkan barang ke keranjang, lalu checkout. Status pesananmu bisa dipantau di halaman Akun. Mau tanya stok dulu? Klik “Tanya Stok” untuk chat ke toko.</p></details>
+   <details><summary>Ada layanan cetak & jilid?</summary><p>Ada. Lihat halaman Layanan atau tanya langsung via WhatsApp.</p></details>
+   <details><summary>Pembayaran dan pengiriman gimana?</summary><p>Info pembayaran dan pengiriman bisa ditanyakan langsung lewat WhatsApp.</p></details>
+  </div>
+  <div class="card info"><h3>Info toko</h3>
+   <p>📍 <span data-f="alamat"></span></p><p>🕒 <span data-f="jam"></span></p><p>✉️ <span data-f="email"></span></p>
+   <a class="btn" data-wa="Halo SoraYume, saya mau tanya." href="#">Chat WhatsApp</a></div>
+ </div></section>
+</div>
+
+<!-- PRODUK -->
+<div class="page" id="p-produk"><div class="wrap head">
+ <h1>Katalog Produk</h1><p>Pilih kategori, klik pesan, dan kami lanjut ngobrol di WhatsApp.</p>
+ <form id="sForm" role="search" style="display:flex;gap:10px;margin:0 0 16px"><input id="sInput" type="search" placeholder="Cari produk, mis. pulpen, tas laptop…" aria-label="Cari produk"><button class="btn" type="submit" style="flex-shrink:0">Cari</button></form>
+ <div class="chips" id="chips" role="group" aria-label="Filter kategori"></div>
+ <div class="grid g4" id="catalog"></div>
+</div></div>
+
+<!-- LAYANAN -->
+<div class="page" id="p-layanan"><div class="wrap head">
+ <h1>Layanan & Paket Hemat</h1><p>Pilih paket atau layanan, lalu masukkan ke keranjang.</p>
+ <div class="grid g3" id="services"></div>
+</div></div>
+
+<!-- TENTANG -->
+<div class="page" id="p-tentang"><div class="wrap head">
+ <h1>Tentang Kami</h1>
+ <div class="grid g2" style="align-items:center">
+  <div><p>SoraYume adalah toko bertema Campus Essentials: perlengkapan kuliah yang praktis dan estetik untuk mahasiswa.</p>
+  <p>Kami menyediakan alat tulis, buku catatan, aksesori gadget dan laptop, tas, sampai perlengkapan meja belajar untuk mahasiswa, dari maba sampai tugas akhir.</p></div>
+  <div class="art" id="aboutArt" style="aspect-ratio:4/3;border-radius:32px;background:var(--blue)"><div class="ic" style="position:static;color:#3f6f8f;width:34%"><svg class="i"><use href="#desk"/></svg></div></div>
+ </div>
+ <h2 style="margin-top:36px">Yang kami usahakan</h2>
+ <div class="grid g3">
+  <div class="card"><h3>Praktis</h3><p>Pilih, chat, pesan. Tanpa proses berbelit.</p></div>
+  <div class="card"><h3>Estetik</h3><p>Perlengkapan yang enak dilihat di meja belajar dan di kampus.</p></div>
+  <div class="card"><h3>Ramah</h3><p>Boleh tanya-tanya dulu sebelum mesan.</p></div>
+ </div>
+</div></div>
+
+<!-- KONTAK -->
+<div class="page" id="p-kontak"><div class="wrap head">
+ <h1>Kontak</h1>
+ <div class="grid g2" style="align-items:start">
+  <div class="card"><h3>Tanya atau permintaan khusus</h3>
+   <form id="orderForm">
+    <label>Nama<input name="nama" required autocomplete="name"></label>
+    <label>Nomor WhatsApp<input name="hp" type="tel" required autocomplete="tel"></label>
+    <label>Kategori / Layanan<select name="kat" id="selKat"></select></label>
+    <label>Pertanyaan / permintaan<textarea name="detail" rows="4" required placeholder="Contoh: apakah paket mahasiswa baru masih ada?"></textarea></label>
+    <button class="btn" type="submit">Kirim Pertanyaan</button>
+    <button class="btn alt" type="button" id="waForm">Kirim via Email saja</button>
+   </form>
+   <p id="orderNote" style="margin:12px 0 0;font-size:.85rem"></p>
+  </div>
+  <div class="card info"><h3>Info kontak</h3>
+   <p>📍 <span data-f="alamat"></span></p><p>🕒 <span data-f="jam"></span></p><p>✉️ <span data-f="email"></span></p><p>💬 <span data-f="wa"></span></p>
+   <a class="btn" data-wa="Halo SoraYume, saya mau tanya." href="#">Chat WhatsApp</a></div>
+ </div>
+</div></div>
+<!-- AKUN -->
+<div class="page" id="p-akun"><div class="wrap head">
+ <h1>Akun</h1>
+ <div id="authBox" class="card" style="max-width:520px">
+  <div class="chips"><button class="chip on" id="tLogin" type="button">Masuk</button><button class="chip" id="tReg" type="button">Daftar</button></div>
+  <form id="loginU"><label>Email<input name="id" type="email" required autocomplete="email"></label><label>Password<input name="pw" type="password" required autocomplete="current-password"></label><a href="#" id="forgotU" style="justify-self:end;font-weight:600">Lupa password?</a><button class="btn" type="submit">Masuk</button></form>
+  <form id="regU" hidden><label>Nama lengkap<input name="nama" required autocomplete="name"></label><label>Nomor HP<input name="hp" type="tel" required autocomplete="tel"></label><label>Email<input name="email" type="email" required autocomplete="email"></label><label>Alamat lengkap<textarea name="alamat" rows="3" required></textarea></label><label>Password (min. 6 karakter)<input name="pw" type="password" minlength="6" required autocomplete="new-password"></label><button class="btn" type="submit">Daftar</button></form>
+  <p id="authMsg" style="margin:10px 0 0;color:var(--ink)"></p>
+ </div>
+ <div id="meBox" hidden>
+  <div class="card" style="margin-bottom:24px"><h3 id="meName"></h3><p id="meInfo"></p><button class="btn alt" id="outU" type="button">Keluar</button> <button class="btn alt" id="chgPw" type="button">Ganti password</button></div>
+  <h2>Pesanan saya</h2><div id="myOrders" class="grid g2"></div>
+ </div>
+</div></div>
+
+<!-- KERANJANG & CHECKOUT -->
+<div class="page" id="p-keranjang"><div class="wrap head">
+ <h1>Keranjang & Checkout</h1>
+ <div id="cartEmpty" class="card" hidden>Keranjangmu masih kosong. <a href="#produk"><b>Belanja dulu →</b></a></div>
+ <div id="cartBox" class="grid g2" style="align-items:start">
+  <div class="card"><h3>Barang</h3><div id="cartItems"></div><p class="price" id="cartTotal" style="margin:12px 0 0"></p></div>
+  <div class="card"><h3>Checkout</h3>
+   <div id="needLogin"><p>Masuk atau daftar dulu supaya pesananmu tercatat dan bisa dipantau.</p><a class="btn" href="#akun" id="goLogin">Masuk / Daftar</a></div>
+   <form id="coForm" hidden>
+    <label>Nama penerima<input name="nama" required></label>
+    <label>Nomor HP<input name="hp" type="tel" required></label>
+    <label>Alamat pengiriman<textarea name="alamat" rows="3" required></textarea></label>
+    <label>Pembayaran<select name="bayar"><option>Transfer Bank</option><option>COD (bayar di tempat)</option><option>Ambil & bayar di toko</option></select></label>
+    <label>Catatan (opsional)<input name="cat"></label>
+    <button class="btn" type="submit">Buat Pesanan</button>
+   </form>
+   <p style="margin:14px 0 0"><a href="#" data-wa="Halo SoraYume, saya mau tanya stok / pesanan saya." target="_blank" rel="noopener"><b>Tanya stok ke toko →</b></a></p>
+  </div>
+ </div>
+</div></div>
+
+<!-- LAPORAN BUG -->
+<div class="page" id="p-laporan"><div class="wrap head">
+ <h1>Laporkan Bug</h1><p>Nemu tampilan yang error atau fitur yang tidak jalan? Ceritakan di sini, biar bisa diperbaiki.</p>
+ <div class="card" style="max-width:640px"><form id="bugForm">
+  <label>Bagian yang bermasalah<select name="bag"><option>Beranda</option><option>Produk / Pencarian</option><option>Layanan</option><option>Formulir order</option><option>Halaman Admin</option><option>Lainnya</option></select></label>
+  <label>Apa yang terjadi?<textarea name="desc" rows="4" required placeholder="Contoh: tombol Pesan Sekarang tidak bisa diklik"></textarea></label>
+  <label>Langkah sebelum error (opsional)<textarea name="steps" rows="3"></textarea></label>
+  <label>Kontak kamu (opsional)<input name="kon" placeholder="Email atau nomor WhatsApp"></label>
+  <button class="btn" type="submit">Kirim ke Email</button><button class="btn alt" type="button" id="bugWa">Kirim via WhatsApp</button>
+ </form><p style="margin:12px 0 0;font-size:.85rem">Info browser dan ukuran layar ikut terkirim otomatis supaya bug lebih mudah dicari.</p></div>
+</div></div>
+
+<!-- ADMIN (CRUD) -->
+<div class="page" id="p-admin"><div class="wrap head">
+ <h1>Admin</h1>
+ <div id="aLogin" class="card" style="max-width:420px"><h3>Login admin</h3>
+  <form id="loginForm"><label>Email admin<input id="aEm" type="email" required autocomplete="username"></label><label>Password<input id="pw" type="password" required autocomplete="current-password"></label><a href="#" id="forgotA" style="justify-self:end;font-weight:600">Lupa password?</a><button class="btn" type="submit">Masuk</button></form><p id="aMsg" style="margin:10px 0 0"></p></div>
+ <div id="aNo" class="card" style="max-width:480px" hidden><h3>Akun ini bukan admin</h3><p>Keluar, lalu masuk dengan akun admin.</p><button class="btn alt" id="aOut" type="button">Keluar</button></div>
+ <div id="aPanel" hidden>
+  <p style="display:flex;flex-wrap:wrap;gap:10px"><button class="btn alt" id="logout" type="button">Keluar</button><button class="btn alt" id="resetP" type="button">Isi produk contoh</button><button class="btn alt" id="tesMail" type="button">Kirim email tes</button></p>
+  <div class="grid g2" style="align-items:start">
+   <div class="card"><h3 id="pTitle">Tambah produk</h3>
+    <form id="pForm"><input type="hidden" name="pid">
+     <label>Nama produk<input name="nama" required></label>
+     <label>Kategori<select name="kat" id="pCat"></select></label>
+     <label>Harga normal (angka, contoh 25000)<input name="harga" type="number" min="0"></label>
+     <label>Diskon % (kosong = tanpa diskon)<input name="disc" type="number" min="0" max="90"></label>
+     <label>URL foto (opsional)<input name="img" type="url"></label>
+     <label>Atau unggah foto dari perangkat<input type="file" id="pFile" accept="image/*"></label><img id="pPrev" alt="" style="max-width:120px;border-radius:12px;display:none">
+     <label style="display:flex;gap:10px;align-items:center"><input type="checkbox" name="top" style="width:auto;min-height:0"> Tampilkan di Produk Pilihan</label>
+     <button class="btn" id="pSave" type="submit">Tambah produk</button><button class="btn alt" type="button" id="pCancel">Batal</button></form></div>
+   <div class="card" style="overflow-x:auto"><h3>Daftar produk</h3><table><thead><tr><th>Nama</th><th>Kategori</th><th>Harga</th><th>Aksi</th></tr></thead><tbody id="aBody"></tbody></table></div>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:28px"><h2 style="margin:0">Pesanan masuk</h2><button class="btn alt" id="aRef" type="button">Muat ulang</button></div>
+  <div class="card" style="overflow-x:auto"><table><thead><tr><th>ID</th><th>Pelanggan</th><th>Pesanan</th><th>Total</th><th>Status</th></tr></thead><tbody id="aOrders"></tbody></table></div>
+  <h2 style="margin-top:28px">Info toko</h2>
+  <div class="card" style="max-width:640px"><form id="cForm">
+   <label>Nama toko<input name="nama" required></label>
+   <label>Nomor WhatsApp (format 62xxxxxxxxxx)<input name="wa" required></label>
+   <label>Email toko<input name="email" type="email"></label>
+   <label>Alamat toko<textarea name="alamat" rows="2"></textarea></label>
+   <label>Jam buka<input name="jam"></label>
+   <button class="btn" type="submit">Simpan info toko</button></form></div>
+  <h2 style="margin-top:28px">Tampilan: gambar & tulisan</h2>
+  <p>Unggah gambar langsung dari perangkat (atau isi link gambar), dan ubah tulisan di bawah. Perubahan langsung terlihat di browser ini. Supaya berlaku untuk semua pengunjung, klik “Buat kode” lalu tempel hasilnya di file config.js.</p>
+  <div class="grid g2" style="align-items:start">
+   <div class="card"><h3>Gambar</h3><form id="iForm"><div id="iList" style="display:grid;gap:12px"></div><button class="btn" type="submit">Simpan gambar</button></form></div>
+   <div class="card"><h3>Tulisan</h3><form id="tForm"><div id="tList" style="display:grid;gap:12px;max-height:520px;overflow:auto;padding:2px"></div><button class="btn" type="submit">Simpan tulisan</button></form></div>
+  </div>
+  <div class="card" style="margin-top:18px"><h3>Buat kode permanen</h3><p>Klik “Buat kode”, salin isi kotak, lalu tempel di file config.js untuk menggantikan semua isi di antara tanda MULAI dan SELESAI TEKS & GAMBAR.</p><div style="display:flex;flex-wrap:wrap;gap:10px"><button class="btn alt" id="exBtn" type="button">Buat kode</button><button class="btn alt" id="resetV" type="button">Kembalikan tampilan awal</button></div><textarea id="exOut" rows="8" readonly style="margin-top:12px"></textarea></div>
+ </div>
+</div></div>
+</main>
+<div id="toast" role="status"></div>
+
+<footer><div class="wrap">© <span id="yr"></span> <span>SoraYume · Campus Essentials. Semua kebutuhan kuliah, beres di sini.</span> · <a href="#laporan">Laporkan bug</a> · <a href="#admin">Admin</a></div></footer>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
